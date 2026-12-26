@@ -4,6 +4,14 @@ Virtual Reality course project. An endless runner game, in the spirit of Subway 
 
 No VR headset is needed: everything runs on a normal laptop with its webcam.
 
+## Screenshots
+
+**The game**: trains, barriers to jump over, red bars to slide under, and coins
+![Game](images/game.png)
+
+**Hand tracking**: the 21 hand landmarks found by MediaPipe (camera image hidden), and the head position that drives the camera (`Head: x, y, z`)
+![Hand tracking](images/hand_tracking.png)
+
 ## VR techniques used
 
 | Technique | How it works in the project |
