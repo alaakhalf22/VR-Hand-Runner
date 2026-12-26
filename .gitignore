@@ -1,0 +1,8 @@
+# Not part of the project (old Unity attempt and personal files)
+Unity/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
